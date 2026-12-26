@@ -2,7 +2,7 @@
 
 ## Summary
 
-Diagnóstico por Código is a Building AI course project: an AI service by Easy Multiservice (Bronx, New York) that explains OBD-II car fault codes in plain Spanish — likely causes, urgency, and what to check first — as a monthly subscription app.
+Diagnóstico por Código is a Building AI course project by Easy Multiservice (Bronx, New York): an AI app that explains OBD-II car fault codes in plain Spanish — causes, urgency, and first checks.
 
 ## 1. Your idea in a nutshell
 
